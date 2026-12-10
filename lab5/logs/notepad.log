@@ -1,0 +1,50 @@
+2026-12-07 10:02:47.490 INFO  [main] Main - === Notepad Application (Lab 5) Started ===
+2026-12-07 10:02:47.495 INFO  [main] Notepad - Created Notepad for owner: Ilya
+2026-12-07 10:02:47.496 DEBUG [main] Notepad - Added entry on 2026-11-29 to notepad 'Ilya': [2026-11-29 09:30] (P4, done=false) Lecture: Differential equations [owner=Ilya]
+2026-12-07 10:02:47.496 DEBUG [main] Notepad - Added entry on 2026-11-29 to notepad 'Ilya': [2026-11-29 14:00] (P5, done=false) Java Lab 5: Finish inner and anonymous classes [owner=Ilya]
+2026-12-07 10:02:47.496 DEBUG [main] Notepad - Added entry on 2026-11-29 to notepad 'Ilya': [2026-11-29 19:00] (P3, done=false) Workout: Evening gym session [owner=Ilya]
+2026-12-07 10:02:47.496 DEBUG [main] Notepad - Added entry on 2026-11-30 to notepad 'Ilya': [2026-11-30 10:15] (P5, done=false) Go Course: APK static analyzer prototype [owner=Ilya]
+2026-12-07 10:02:47.496 DEBUG [main] Notepad - Added entry on 2026-11-30 to notepad 'Ilya': [2026-11-30 16:45] (P2, done=false) Meeting: Student committee sync [owner=Ilya]
+2026-12-07 10:02:47.496 INFO  [main] Main - --- Entries on 2026-11-29 (multiple entries per single date) ---
+2026-12-07 10:02:47.496 INFO  [main] Main -   [2026-11-29 09:30] (P4, done=false) Lecture: Differential equations [owner=Ilya]
+2026-12-07 10:02:47.496 INFO  [main] Main -   [2026-11-29 14:00] (P5, done=false) Java Lab 5: Finish inner and anonymous classes [owner=Ilya]
+2026-12-07 10:02:47.496 INFO  [main] Main -   [2026-11-29 19:00] (P3, done=false) Workout: Evening gym session [owner=Ilya]
+2026-12-07 10:02:47.496 INFO  [main] Notepad - Filter search completed. Matched 2 entries.
+2026-12-07 10:02:47.497 INFO  [main] Main - --- Urgent Entries (found via Anonymous Class EntryFilter) ---
+2026-12-07 10:02:47.497 INFO  [main] Main -   [2026-11-29 14:00] (P5, done=false) Java Lab 5: Finish inner and anonymous classes [owner=Ilya]
+2026-12-07 10:02:47.497 INFO  [main] Main -   [2026-11-30 10:15] (P5, done=false) Go Course: APK static analyzer prototype [owner=Ilya]
+2026-12-07 10:02:47.497 INFO  [main] Notepad - Executing action 'MarkTodayEntriesCompleted' on filtered entries...
+2026-12-07 10:02:47.497 INFO  [main] Notepad - Filter search completed. Matched 3 entries.
+2026-12-07 10:02:47.497 DEBUG [main] Notepad - Entry 'Lecture' on 2026-11-29 marked as completed.
+2026-12-07 10:02:47.497 INFO  [main] Main - Completed via Anonymous EntryAction: Lecture
+2026-12-07 10:02:47.497 DEBUG [main] Notepad - Entry 'Java Lab 5' on 2026-11-29 marked as completed.
+2026-12-07 10:02:47.497 INFO  [main] Main - Completed via Anonymous EntryAction: Java Lab 5
+2026-12-07 10:02:47.497 DEBUG [main] Notepad - Entry 'Workout' on 2026-11-29 marked as completed.
+2026-12-07 10:02:47.497 INFO  [main] Main - Completed via Anonymous EntryAction: Workout
+2026-12-07 10:02:47.497 INFO  [main] Main - --- All Entries After Processing ---
+2026-12-07 10:02:47.497 INFO  [main] Main -   [2026-11-29 09:30] (P4, done=true) Lecture: Differential equations [owner=Ilya]
+2026-12-07 10:02:47.498 INFO  [main] Main -   [2026-11-29 14:00] (P5, done=true) Java Lab 5: Finish inner and anonymous classes [owner=Ilya]
+2026-12-07 10:02:47.498 INFO  [main] Main -   [2026-11-29 19:00] (P3, done=true) Workout: Evening gym session [owner=Ilya]
+2026-12-07 10:02:47.498 INFO  [main] Main -   [2026-11-30 10:15] (P5, done=false) Go Course: APK static analyzer prototype [owner=Ilya]
+2026-12-07 10:02:47.498 INFO  [main] Main -   [2026-11-30 16:45] (P2, done=false) Meeting: Student committee sync [owner=Ilya]
+2026-12-07 10:02:47.498 INFO  [main] Main - === Notepad Application Finished ===
+2026-12-07 11:12:52.774 INFO  [main] Notepad - Created Notepad for owner: TestUser
+2026-12-07 11:12:52.777 ERROR [main] Notepad - Cannot add entry: date is null.
+2026-12-07 11:12:52.781 INFO  [main] Notepad - Created Notepad for owner: TestUser
+2026-12-07 11:12:52.782 DEBUG [main] Notepad - Added entry on 2026-11-29 to notepad 'TestUser': [2026-11-29 10:00] (P3, done=false) Task 1: First task [owner=TestUser]
+2026-12-07 11:12:52.782 DEBUG [main] Notepad - Added entry on 2026-11-29 to notepad 'TestUser': [2026-11-29 12:00] (P4, done=false) Task 2: Second task [owner=TestUser]
+2026-12-07 11:12:52.783 DEBUG [main] Notepad - Added entry on 2026-11-30 to notepad 'TestUser': [2026-11-30 15:00] (P2, done=false) Task 3: Other day task [owner=TestUser]
+2026-12-07 11:12:52.784 INFO  [main] Notepad - Created Notepad for owner: TestUser
+2026-12-07 11:12:52.784 DEBUG [main] Notepad - Added entry on 2026-11-29 to notepad 'TestUser': [2026-11-29 09:00] (P1, done=false) Low: Body [owner=TestUser]
+2026-12-07 11:12:52.784 DEBUG [main] Notepad - Added entry on 2026-11-29 to notepad 'TestUser': [2026-11-29 11:00] (P5, done=false) High: Body [owner=TestUser]
+2026-12-07 11:12:52.784 DEBUG [main] Notepad - Added entry on 2026-11-30 to notepad 'TestUser': [2026-11-30 14:00] (P5, done=false) High 2: Body [owner=TestUser]
+2026-12-07 11:12:52.784 INFO  [main] Notepad - Filter search completed. Matched 2 entries.
+2026-12-07 11:12:52.785 INFO  [main] Notepad - Executing action 'CompleteHighPriority' on filtered entries...
+2026-12-07 11:12:52.785 INFO  [main] Notepad - Filter search completed. Matched 1 entries.
+2026-12-07 11:12:52.785 DEBUG [main] Notepad - Entry 'High' on 2026-11-29 marked as completed.
+2026-12-07 11:12:52.786 INFO  [main] Notepad - Created Notepad for owner: TestUser
+2026-12-07 11:12:52.786 WARN  [main] Notepad - Empty notepad owner provided. Using default 'Default Owner'.
+2026-12-07 11:12:52.786 INFO  [main] Notepad - Created Notepad for owner: Default Owner
+2026-12-07 11:12:52.786 DEBUG [main] Notepad - Added entry on 2026-11-29 to notepad 'Default Owner': [2026-11-29 12:00] (P3, done=false) Untitled:  [owner=Default Owner]
+2026-12-07 11:12:52.787 INFO  [main] Notepad - Created Notepad for owner: TestUser
+2026-12-07 11:12:52.787 DEBUG [main] Notepad - No entries found for date 2030-01-01
