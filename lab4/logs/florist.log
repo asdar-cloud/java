@@ -1,0 +1,7 @@
+2026-12-07 15:13:10.979 WARN  [main] FlowerFactory - Invalid freshness level (99). Must be 1..10. Applying default: 5
+2026-12-07 15:13:10.987 WARN  [main] FlowerFactory - Invalid stem length (-5.0). Applying default: 40.0
+2026-12-07 15:13:10.987 WARN  [main] FlowerFactory - Invalid branch count format 'invalid_int'. Using default: 1
+2026-12-07 15:13:10.987 DEBUG [main] FlowerFactory - OrchidFactory created Orchid: Unnamed Flower
+2026-12-07 15:13:10.991 INFO  [main] BouquetService - Found 1 flower(s) within stem length range [40.0 .. 50.0] cm.
+2026-12-07 15:13:10.991 WARN  [main] BouquetService - minLength (50.0) > maxLength (40.0). Swapping bounds.
+2026-12-07 15:13:10.991 INFO  [main] BouquetService - Found 1 flower(s) within stem length range [40.0 .. 50.0] cm.

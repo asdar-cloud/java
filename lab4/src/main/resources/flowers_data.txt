@@ -1,0 +1,10 @@
+ROSE;Red Naomie;12.50;9;60.0;true
+TULIP;Yellow Queen;5.00;8;35.5;false
+ORCHID;Phalaenopsis;25.00;10;45.0;3
+ROSE;Broken Rose;-15.00;15;-10.0;true
+UNKNOWN_TYPE;Mystery;10.0;5;30.0;true
+TULIP;BadPriceTulip;not_a_number;7;40.0;true
+ORCHID;White Dream;22.00;6;50.0;2
+ACCESSORY;Silk Ribbon;3.50
+ACCESSORY;Kraft Paper;2.00
+ACCESSORY;InvalidWrap;-5.00
