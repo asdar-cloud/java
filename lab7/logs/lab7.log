@@ -1,0 +1,28 @@
+2026-12-07 11:31:59.304 INFO  [main] Main - === Lab 7: Functional Interfaces & Lambdas Started ===
+2026-12-07 11:31:59.305 INFO  [main] Main - --- Task 1: Currying (Custom vs Standard Functional Interfaces) ---
+2026-12-07 11:31:59.310 INFO  [main] Main - Addition (12.5 + 7.5): custom=20.0, standard=20.0
+2026-12-07 11:31:59.311 INFO  [main] Main - Regex match ('student@bsu.by' against '^[A-Za-z0-9+_.-]+@[A-Za-z0-9.-]+$'): custom=true, standard=true
+2026-12-07 11:31:59.311 INFO  [main] Main - Regex split ('Java, C++; Go   Bash'): custom=[Java, C++, Go, Bash], standard=[Java, C++, Go, Bash]
+2026-12-07 11:31:59.311 INFO  [main] Main - --- Task 15: Sorting Points by Distance from Origin ---
+2026-12-07 11:31:59.314 INFO  [main] Main - Original points: (5:5), (1:1), (0:4), (-3:4), (2:-1)
+2026-12-07 11:31:59.314 INFO  [main] Main - Sorted (Custom interface):   (1:1), (2:-1), (0:4), (-3:4), (5:5)
+2026-12-07 11:31:59.314 INFO  [main] Main - Sorted (Standard interface): (1:1), (2:-1), (0:4), (-3:4), (5:5)
+2026-12-07 11:31:59.314 INFO  [main] Main - --- Task 30: Point Inside Polygon ---
+2026-12-07 11:31:59.315 INFO  [main] Main - Point (1:2) inside polygon: custom=true, standard=true
+2026-12-07 11:31:59.315 INFO  [main] Main - Point (3:5) inside polygon: custom=false, standard=false
+2026-12-07 11:31:59.315 INFO  [main] Main - Point (3:0) (on boundary) inside polygon: custom=true, standard=true
+2026-12-07 11:31:59.315 INFO  [main] Main - === Lab 7 Finished ===
+2026-12-07 11:32:21.999 INFO  [main] Main - === Lab 7 Started ===
+2026-12-07 11:32:22.000 INFO  [main] Main - --- Task 1: Currying (Custom vs Standard Functional Interfaces) ---
+2026-12-07 11:32:22.005 INFO  [main] Main - Addition (12.5 + 7.5): custom=20.0, standard=20.0
+2026-12-07 11:32:22.006 INFO  [main] Main - Regex match ('student@bsu.by' against '^[A-Za-z0-9+_.-]+@[A-Za-z0-9.-]+$'): custom=true, standard=true
+2026-12-07 11:32:22.007 INFO  [main] Main - Regex split ('Java, C++; Go   Bash'): custom=[Java, C++, Go, Bash], standard=[Java, C++, Go, Bash]
+2026-12-07 11:32:22.007 INFO  [main] Main - --- Task 15: Sorting Points by Distance from Origin ---
+2026-12-07 11:32:22.009 INFO  [main] Main - Original points: (5:5), (1:1), (0:4), (-3:4), (2:-1)
+2026-12-07 11:32:22.010 INFO  [main] Main - Sorted (Custom interface):   (1:1), (2:-1), (0:4), (-3:4), (5:5)
+2026-12-07 11:32:22.010 INFO  [main] Main - Sorted (Standard interface): (1:1), (2:-1), (0:4), (-3:4), (5:5)
+2026-12-07 11:32:22.010 INFO  [main] Main - --- Task 30: Point Inside Polygon ---
+2026-12-07 11:32:22.010 INFO  [main] Main - Point (1:2) inside polygon: custom=true, standard=true
+2026-12-07 11:32:22.011 INFO  [main] Main - Point (3:5) inside polygon: custom=false, standard=false
+2026-12-07 11:32:22.011 INFO  [main] Main - Point (3:0) (on boundary) inside polygon: custom=true, standard=true
+2026-12-07 11:32:22.011 INFO  [main] Main - === Lab 7 Finished ===
