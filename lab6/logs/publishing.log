@@ -1,0 +1,37 @@
+2026-12-07 11:20:16.021 INFO  [main] Main -   Magazine{title='Arch Linux Monthly', author='L. Torvalds', status=SENT_TO_PRINT, contract='CTR-2026-02', paid=true, printRun=5000}
+2026-12-07 11:20:16.023 INFO  [main] Main -   Textbook{title='Differential Equations', author='A. Petrov', status=CLOSED, contract='CTR-2026-03', paid=true, printRun=3500}
+2026-12-07 11:20:16.023 INFO  [main] Main - === Publishing House Process Management Finished ===
+2026-12-07 11:21:45.776 INFO  [main] AbstractPublication - [Clean Code] Contract 'C-101' signed for amount 3000.0.
+2026-12-07 11:21:45.778 INFO  [main] AbstractPublication - [Book: Clean Code] Assigned ISBN: 978-0-13-235088-4
+2026-12-07 11:21:45.778 INFO  [main] AbstractPublication - [Book: Clean Code] Cover designed: type='Hardcover', artist='Designer A'
+2026-12-07 11:21:45.778 INFO  [main] AbstractPublication - [Clean Code] Publication opened for production.
+2026-12-07 11:21:45.778 INFO  [main] AbstractPublication - [Clean Code] Publication edited. Notes: 'Minor fixes'
+2026-12-07 11:21:45.778 INFO  [main] AbstractPublication - [Clean Code] Publication typeset in format 'A5'.
+2026-12-07 11:21:45.778 INFO  [main] AbstractPublication - [Clean Code] Publication paid in full (3000.0).
+2026-12-07 11:21:45.778 INFO  [main] AbstractPublication - [Clean Code] Sent to print. Print run: 1500 copies.
+2026-12-07 11:21:45.778 INFO  [main] AbstractPublication - [Clean Code] Publication closed.
+2026-12-07 11:21:45.785 ERROR [main] AbstractPublication - [Test] Action 'open' denied: contract is not signed.
+2026-12-07 11:21:45.785 INFO  [main] AbstractPublication - [Test] Contract 'C-104' signed for amount 1000.0.
+2026-12-07 11:21:45.785 ERROR [main] AbstractPublication - [Test] Cannot send to print before payment.
+2026-12-07 11:21:45.786 WARN  [main] AbstractPublication - [Test] Partial payment (500.0) is less than contract amount (1000.0).
+2026-12-07 11:21:45.787 INFO  [main] PublishingHouseManager - Registered publication in portfolio: Linear Algebra
+2026-12-07 11:21:45.787 INFO  [main] PublishingHouseManager - --- Starting standard production pipeline for 'Linear Algebra' ---
+2026-12-07 11:21:45.787 INFO  [main] AbstractPublication - [Linear Algebra] Contract 'C-103' signed for amount 5000.0.
+2026-12-07 11:21:45.787 INFO  [main] AbstractPublication - [Linear Algebra] Publication opened for production.
+2026-12-07 11:21:45.787 INFO  [main] AbstractPublication - [Linear Algebra] Publication edited. Notes: 'Checked'
+2026-12-07 11:21:45.787 INFO  [main] AbstractPublication - [Linear Algebra] Publication typeset in format 'B5'.
+2026-12-07 11:21:45.787 INFO  [main] AbstractPublication - [Linear Algebra] Publication paid in full (5000.0).
+2026-12-07 11:21:45.788 INFO  [main] AbstractPublication - [Linear Algebra] Sent to print. Print run: 1000 copies.
+2026-12-07 11:21:45.788 INFO  [main] PublishingHouseManager - --- Pipeline finished for 'Linear Algebra' (Status: SENT_TO_PRINT) ---
+2026-12-07 11:21:45.788 INFO  [main] AbstractPublication - [Textbook: Linear Algebra] Approved by Ministry of Education. Protocol: PROTO-42
+2026-12-07 11:21:45.788 INFO  [main] AbstractPublication - [Textbook: Linear Algebra] Attached 85 practical tasks.
+2026-12-07 11:21:45.788 INFO  [main] AbstractPublication - [Textbook: Linear Algebra] Target audience set to '1st Year'.
+2026-12-07 11:21:45.789 INFO  [main] AbstractPublication - [Tech Digest] Contract 'C-102' signed for amount 1200.0.
+2026-12-07 11:21:45.789 INFO  [main] AbstractPublication - [Magazine: Tech Digest] Assigned ISSN: 1234-5678
+2026-12-07 11:21:45.789 INFO  [main] AbstractPublication - [Magazine: Tech Digest] Scheduled issue #7 for July
+2026-12-07 11:21:45.789 INFO  [main] AbstractPublication - [Magazine: Tech Digest] Approved advertising block: 5 pages.
+2026-12-07 11:21:45.789 WARN  [main] AbstractPublication - [Tech Digest] Publication cancelled. Reason: Budget freeze
+2026-12-07 11:21:45.790 ERROR [main] AbstractPublication - [Tech Digest] Action 'edit' denied: publication is CANCELLED.
+2026-12-07 11:21:45.790 INFO  [main] AbstractPublication - [Tech Digest] Publication reopened.
+2026-12-07 11:21:45.790 INFO  [main] AbstractPublication - [Tech Digest] Publication paid in full (1200.0).
+2026-12-07 11:21:45.790 INFO  [main] AbstractPublication - [Tech Digest] Sent to print. Print run: 4000 copies.
