@@ -1,0 +1,33 @@
+2026-12-20 19:21:25.838 INFO  [main] Main - === Lab 8 Started ===
+2026-12-20 19:21:25.839 INFO  [main] Main - --- Task A1: Replace k-th letter in each word ---
+2026-12-20 19:21:25.843 INFO  [main] Main - Text: 'Java makes programming fun and useful'
+2026-12-20 19:21:25.843 INFO  [main] Main - k = 3, replacement symbol = '*'
+2026-12-20 19:21:25.844 INFO  [main] Main - String methods result: 'Ja*a ma*es pr*gramming fu* an* us*ful'
+2026-12-20 19:21:25.846 INFO  [main] Main - Stream result:         'Ja*a ma*es pr*gramming fu* an* us*ful'
+2026-12-20 19:21:25.846 INFO  [main] Main - k = 20 (greater than every word length) -> unchanged:
+2026-12-20 19:21:25.846 INFO  [main] Main - String methods result: 'Java makes programming fun and useful'
+2026-12-20 19:21:25.847 INFO  [main] Main - Stream result:         'Java makes programming fun and useful'
+2026-12-20 19:21:25.847 INFO  [main] Main - --- Task A2: Replace every letter with its alphabet number ---
+2026-12-20 19:21:25.847 INFO  [main] Main - Latin text: 'Hello'
+2026-12-20 19:21:25.848 INFO  [main] Main - String methods result:
+H  e   l   l   o
+8  5  12  12  15
+2026-12-20 19:21:25.849 INFO  [main] Main - Stream result:
+H  e   l   l   o
+8  5  12  12  15
+2026-12-20 19:21:25.849 INFO  [main] Main - Cyrillic text: 'Привет'
+2026-12-20 19:21:25.849 INFO  [main] Main - String methods result:
+ П   р   и  в  е   т
+17  18  10  3  6  20
+2026-12-20 19:21:25.849 INFO  [main] Main - Stream result:
+ П   р   и  в  е   т
+17  18  10  3  6  20
+2026-12-20 19:21:25.849 INFO  [main] Main - --- Task C1: Strong password check ---
+2026-12-20 19:21:25.850 INFO  [main] Main - Password 'StrongPass_1': String methods=true, Stream=true
+2026-12-20 19:21:25.851 INFO  [main] Main - Password 'weakpass_1': String methods=false, Stream=false
+2026-12-20 19:21:25.851 INFO  [main] Main - Password 'SHORT_1A': String methods=false, Stream=false
+2026-12-20 19:21:25.851 INFO  [main] Main - Password 'NoDigitsHere': String methods=false, Stream=false
+2026-12-20 19:21:25.851 INFO  [main] Main - Password 'has1lower': String methods=false, Stream=false
+2026-12-20 19:21:25.851 INFO  [main] Main - Password 'HAS1UPPER': String methods=false, Stream=false
+2026-12-20 19:21:25.851 INFO  [main] Main - Password 'Bad-Symbol1A': String methods=false, Stream=false
+2026-12-20 19:21:25.851 INFO  [main] Main - === Lab 8 Finished ===
