@@ -1,0 +1,12 @@
+2026-12-20 19:32:26.785 INFO  [main] Main - === Lab 10 Started ===
+2026-12-20 19:32:26.789 INFO  [main] Main - Input file: /home/asdar/Documents/VSCode/Java/lab10/input/numbers.txt
+2026-12-20 19:32:26.793 DEBUG [main] Main - Read record: '1234.56' [en-US] -> 1234.56
+2026-12-20 19:32:26.793 DEBUG [main] Main - Read record: '1234,56' [ru-RU] -> 1234.56
+2026-12-20 19:32:26.793 DEBUG [main] Main - Read record: '1234,56' [de-DE] -> 1234.56
+2026-12-20 19:32:26.793 DEBUG [main] Main - Read record: '9876.54321' [en-US] -> 9876.54321
+2026-12-20 19:32:26.793 DEBUG [main] Main - Read record: '42,5' [de-DE] -> 42.5
+2026-12-20 19:32:26.793 DEBUG [main] Main - Read record: '-15,75' [ru-RU] -> -15.75
+2026-12-20 19:32:26.793 INFO  [main] Main - Успешно прочитано чисел: 6
+2026-12-20 19:32:26.795 INFO  [main] Main - Сумма прочитанных чисел: 13606.97321
+2026-12-20 19:32:26.795 INFO  [main] Main - Среднее значение: 2267.8288683333335
+2026-12-20 19:32:26.795 INFO  [main] Main - === Lab 10 Finished ===

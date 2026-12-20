@@ -1,0 +1,8 @@
+/home/asdar/Documents/VSCode/Java/lab10/src/main/java/com/university/lab10/Main.java
+/home/asdar/Documents/VSCode/Java/lab10/src/main/java/com/university/lab10/exception/InsufficientMemoryException.java
+/home/asdar/Documents/VSCode/Java/lab10/src/main/java/com/university/lab10/exception/InvalidNumberRecordException.java
+/home/asdar/Documents/VSCode/Java/lab10/src/main/java/com/university/lab10/exception/NoRecordsException.java
+/home/asdar/Documents/VSCode/Java/lab10/src/main/java/com/university/lab10/exception/NumbersFileException.java
+/home/asdar/Documents/VSCode/Java/lab10/src/main/java/com/university/lab10/exception/ValueOutOfRangeException.java
+/home/asdar/Documents/VSCode/Java/lab10/src/main/java/com/university/lab10/model/NumberRecord.java
+/home/asdar/Documents/VSCode/Java/lab10/src/main/java/com/university/lab10/service/NumbersFileProcessor.java
