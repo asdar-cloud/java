@@ -1,0 +1,12 @@
+/home/asdar/Documents/VSCode/Java/lab9/src/main/java/com/university/lab9/Main.java
+/home/asdar/Documents/VSCode/Java/lab9/src/main/java/com/university/lab9/io/TextFileService.java
+/home/asdar/Documents/VSCode/Java/lab9/src/main/java/com/university/lab9/model/Lexeme.java
+/home/asdar/Documents/VSCode/Java/lab9/src/main/java/com/university/lab9/model/Paragraph.java
+/home/asdar/Documents/VSCode/Java/lab9/src/main/java/com/university/lab9/model/PunctuationMark.java
+/home/asdar/Documents/VSCode/Java/lab9/src/main/java/com/university/lab9/model/Sentence.java
+/home/asdar/Documents/VSCode/Java/lab9/src/main/java/com/university/lab9/model/Symbol.java
+/home/asdar/Documents/VSCode/Java/lab9/src/main/java/com/university/lab9/model/Text.java
+/home/asdar/Documents/VSCode/Java/lab9/src/main/java/com/university/lab9/model/Word.java
+/home/asdar/Documents/VSCode/Java/lab9/src/main/java/com/university/lab9/parser/TextParser.java
+/home/asdar/Documents/VSCode/Java/lab9/src/main/java/com/university/lab9/service/RepeatedWordsResult.java
+/home/asdar/Documents/VSCode/Java/lab9/src/main/java/com/university/lab9/service/RepeatedWordsService.java

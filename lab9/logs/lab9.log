@@ -1,0 +1,9 @@
+2026-12-20 19:31:52.347 INFO  [main] Main - === Lab 9 Started ===
+2026-12-20 19:31:52.351 INFO  [main] Main - Input file:  /home/asdar/Documents/VSCode/Java/lab9/input/text.txt
+2026-12-20 19:31:52.351 INFO  [main] Main - Output file: /home/asdar/Documents/VSCode/Java/lab9/output/result.txt
+2026-12-20 19:31:52.352 DEBUG [main] Main - Read 512 characters from the input file.
+2026-12-20 19:31:52.354 INFO  [main] Main - Parsed text: 3 paragraph(s), 12 sentence(s).
+2026-12-20 19:31:52.357 INFO  [main] Main - Max sentences sharing an identical word: 5
+2026-12-20 19:31:52.358 DEBUG [main] Main - Words achieving the maximum: [программа]
+2026-12-20 19:31:52.358 INFO  [main] Main - Result successfully written to '/home/asdar/Documents/VSCode/Java/lab9/output/result.txt'.
+2026-12-20 19:31:52.358 INFO  [main] Main - === Lab 9 Finished ===

@@ -1,0 +1,13 @@
+com/university/lab9/service/RepeatedWordsResult.class
+com/university/lab9/parser/TextParser.class
+com/university/lab9/model/Paragraph.class
+com/university/lab9/io/TextFileService.class
+com/university/lab9/model/Symbol$Category.class
+com/university/lab9/model/Lexeme.class
+com/university/lab9/Main.class
+com/university/lab9/model/Word.class
+com/university/lab9/model/PunctuationMark.class
+com/university/lab9/service/RepeatedWordsService.class
+com/university/lab9/model/Text.class
+com/university/lab9/model/Symbol.class
+com/university/lab9/model/Sentence.class
