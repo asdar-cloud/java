@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.university.lab11.Lab11Test" time="0.631" tests="22" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="27"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/asdar/Documents/VSCode/Java/lab11/target/test-classes:/home/asdar/Documents/VSCode/Java/lab11/target/classes:/home/asdar/.m2/repository/org/apache/logging/log4j/log4j-api/2.23.1/log4j-api-2.23.1.jar:/home/asdar/.m2/repository/org/apache/logging/log4j/log4j-core/2.23.1/log4j-core-2.23.1.jar:/home/asdar/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/home/asdar/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/home/asdar/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/asdar/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/home/asdar/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/asdar/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/home/asdar/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/home/asdar/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/home/asdar/.m2/repository/org/mockito/mockito-core/5.11.0/mockito-core-5.11.0.jar:/home/asdar/.m2/repository/net/bytebuddy/byte-buddy/1.14.12/byte-buddy-1.14.12.jar:/home/asdar/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.12/byte-buddy-agent-1.14.12.jar:/home/asdar/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:"/>
+    <property name="java.vm.vendor" value="Arch Linux"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://openjdk.org/"/>
+    <property name="user.timezone" value="Europe/Minsk"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="27"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-27-openjdk/lib"/>
+    <property name="sun.java.command" value="/home/asdar/Documents/VSCode/Java/lab11/target/surefire/surefirebooter-20261220193440088_3.jar /home/asdar/Documents/VSCode/Java/lab11/target/surefire 2026-12-20T19-34-40_050-jvmRun1 surefire-20261220193440088_1tmp surefire_0-20261220193440088_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/asdar/Documents/VSCode/Java/lab11/target/test-classes:/home/asdar/Documents/VSCode/Java/lab11/target/classes:/home/asdar/.m2/repository/org/apache/logging/log4j/log4j-api/2.23.1/log4j-api-2.23.1.jar:/home/asdar/.m2/repository/org/apache/logging/log4j/log4j-core/2.23.1/log4j-core-2.23.1.jar:/home/asdar/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/home/asdar/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/home/asdar/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/asdar/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/home/asdar/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/asdar/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/home/asdar/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/home/asdar/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/home/asdar/.m2/repository/org/mockito/mockito-core/5.11.0/mockito-core-5.11.0.jar:/home/asdar/.m2/repository/net/bytebuddy/byte-buddy/1.14.12/byte-buddy-1.14.12.jar:/home/asdar/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.12/byte-buddy-agent-1.14.12.jar:/home/asdar/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/asdar"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="/usr/lib/jvm/java-27-openjdk"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/asdar/Documents/VSCode/Java/lab11"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="surefire.real.class.path" value="/home/asdar/Documents/VSCode/Java/lab11/target/surefire/surefirebooter-20261220193440088_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="27.0.1.1"/>
+    <property name="user.name" value="asdar"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="7.3.9-arch1-1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/asdar/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="27.0.1.1"/>
+    <property name="user.dir" value="/home/asdar/Documents/VSCode/Java/lab11"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Arch Linux"/>
+    <property name="java.vm.version" value="27.0.1.1"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="71.0"/>
+  </properties>
+  <testcase name="testServiceDeleteMissingReturnsFalse" classname="com.university.lab11.Lab11Test" time="0.372">
+    <system-out><![CDATA[19:34:40.864 &amp#27;[33mWARN &amp#27;[m [main] TaskService - Attempt to delete non-existing task with id x
+]]></system-out>
+    <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (/home/asdar/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.12/byte-buddy-agent-1.14.12.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+  </testcase>
+  <testcase name="testServiceSearchMatchesTitleAndDescription" classname="com.university.lab11.Lab11Test" time="0.002">
+    <system-out><![CDATA[19:34:40.872 &amp#27;[36mDEBUG&amp#27;[m [main] TaskService - Search 'milk' matched 1 task(s).
+]]></system-out>
+  </testcase>
+  <testcase name="testCsvRepositoryRoundTrip(Path)" classname="com.university.lab11.Lab11Test" time="0.017">
+    <system-out><![CDATA[19:34:40.885 &amp#27;[32mINFO &amp#27;[m [main] CsvTaskRepository - Storage file does not exist yet, starting with an empty list: /tmp/junit12784081113705850996/tasks.csv
+19:34:40.886 &amp#27;[36mDEBUG&amp#27;[m [main] TaskFactory - Creating new task of type Обычная with id ae3833b9-ecd4-4b9b-9b77-7b5189bf9d4e
+19:34:40.887 &amp#27;[36mDEBUG&amp#27;[m [main] TaskFactory - Creating new task of type Повторяющаяся with id 44b6302d-fd07-48b2-ac33-ee5293eb5588
+19:34:40.888 &amp#27;[36mDEBUG&amp#27;[m [main] CsvTaskRepository - Saved task ae3833b9-ecd4-4b9b-9b77-7b5189bf9d4e
+19:34:40.888 &amp#27;[36mDEBUG&amp#27;[m [main] CsvTaskRepository - Saved task 44b6302d-fd07-48b2-ac33-ee5293eb5588
+19:34:40.890 &amp#27;[32mINFO &amp#27;[m [main] CsvTaskRepository - Loaded 2 task(s) from /tmp/junit12784081113705850996/tasks.csv
+]]></system-out>
+  </testcase>
+  <testcase name="testFactoryCreatesSimpleTaskWithDefaults" classname="com.university.lab11.Lab11Test" time="0.001">
+    <system-out><![CDATA[19:34:40.892 &amp#27;[36mDEBUG&amp#27;[m [main] TaskFactory - Creating new task of type Обычная with id e121c572-40ec-41a6-9f29-4373a3b8fdb2
+]]></system-out>
+  </testcase>
+  <testcase name="testDeadlineSortStrategyPlacesNullsLast" classname="com.university.lab11.Lab11Test" time="0.001"/>
+  <testcase name="testServiceUpdateMissingTaskThrows" classname="com.university.lab11.Lab11Test" time="0.002">
+    <system-out><![CDATA[19:34:40.895 &amp#27;[33mWARN &amp#27;[m [main] TaskService - Attempt to update non-existing task with id 1
+]]></system-out>
+  </testcase>
+  <testcase name="testServiceCreateRejectsInvalidWithoutSaving" classname="com.university.lab11.Lab11Test" time="0.001"/>
+  <testcase name="testPrioritySortStrategyOrdersByWeightDescending" classname="com.university.lab11.Lab11Test" time="0.001"/>
+  <testcase name="testValidatorRejectsRecurringWithZeroInterval" classname="com.university.lab11.Lab11Test" time="0.0"/>
+  <testcase name="testValidatorAcceptsValidTask" classname="com.university.lab11.Lab11Test" time="0.0"/>
+  <testcase name="testFactoryCreatesRecurringTask" classname="com.university.lab11.Lab11Test" time="0.0">
+    <system-out><![CDATA[19:34:40.900 &amp#27;[36mDEBUG&amp#27;[m [main] TaskFactory - Creating new task of type Повторяющаяся with id 3a42b5c5-6479-465f-83e3-46f63266bbe2
+]]></system-out>
+  </testcase>
+  <testcase name="testServiceCreateSavesAndNotifies" classname="com.university.lab11.Lab11Test" time="0.014">
+    <system-out><![CDATA[19:34:40.912 &amp#27;[32mINFO &amp#27;[m [main] TaskService - Task created: Обычная задача: Do work [Высокий, К выполнению]
+]]></system-out>
+  </testcase>
+  <testcase name="testTitleSortStrategyCaseInsensitive" classname="com.university.lab11.Lab11Test" time="0.001"/>
+  <testcase name="testControllerReturnsFailureResultOnValidationError" classname="com.university.lab11.Lab11Test" time="0.001">
+    <system-out><![CDATA[19:34:40.916 &amp#27;[36mDEBUG&amp#27;[m [main] TaskFactory - Creating new task of type Обычная with id c5e47eb6-cbf6-45a2-b18e-d3e69c73b1fe
+19:34:40.917 &amp#27;[33mWARN &amp#27;[m [main] TaskController - Task creation rejected: Название задачи не может быть пустым.
+]]></system-out>
+  </testcase>
+  <testcase name="testCsvRepositoryDeletePersists(Path)" classname="com.university.lab11.Lab11Test" time="0.002">
+    <system-out><![CDATA[19:34:40.918 &amp#27;[32mINFO &amp#27;[m [main] CsvTaskRepository - Storage file does not exist yet, starting with an empty list: /tmp/junit13349069616826769555/tasks.csv
+19:34:40.918 &amp#27;[36mDEBUG&amp#27;[m [main] TaskFactory - Creating new task of type Обычная with id e9507dd4-eca8-408d-a827-4161cb5cc63b
+19:34:40.918 &amp#27;[36mDEBUG&amp#27;[m [main] CsvTaskRepository - Saved task e9507dd4-eca8-408d-a827-4161cb5cc63b
+19:34:40.918 &amp#27;[36mDEBUG&amp#27;[m [main] CsvTaskRepository - Deleted task e9507dd4-eca8-408d-a827-4161cb5cc63b
+19:34:40.918 &amp#27;[32mINFO &amp#27;[m [main] CsvTaskRepository - Loaded 0 task(s) from /tmp/junit13349069616826769555/tasks.csv
+]]></system-out>
+  </testcase>
+  <testcase name="testOverdueIgnoresFinishedTasks" classname="com.university.lab11.Lab11Test" time="0.0"/>
+  <testcase name="testValidatorRejectsTooLongTitle" classname="com.university.lab11.Lab11Test" time="0.0"/>
+  <testcase name="testValidatorRejectsBlankTitle(String)[1]" classname="com.university.lab11.Lab11Test" time="0.005"/>
+  <testcase name="testValidatorRejectsBlankTitle(String)[2]" classname="com.university.lab11.Lab11Test" time="0.0"/>
+  <testcase name="testValidatorRejectsBlankTitle(String)[3]" classname="com.university.lab11.Lab11Test" time="0.0"/>
+  <testcase name="testControllerDeletesTask" classname="com.university.lab11.Lab11Test" time="0.001">
+    <system-out><![CDATA[19:34:40.937 &amp#27;[32mINFO &amp#27;[m [main] TaskService - Task deleted, id=1
+]]></system-out>
+  </testcase>
+  <testcase name="testStatisticsCountingAndOverdue" classname="com.university.lab11.Lab11Test" time="0.002"/>
+</testsuite>

@@ -1,0 +1,59 @@
+2026-12-20 19:34:40.912 INFO  [main] TaskService - Task created: Обычная задача: Do work [Высокий, К выполнению]
+2026-12-20 19:34:40.916 DEBUG [main] TaskFactory - Creating new task of type Обычная with id c5e47eb6-cbf6-45a2-b18e-d3e69c73b1fe
+2026-12-20 19:34:40.917 WARN  [main] TaskController - Task creation rejected: Название задачи не может быть пустым.
+2026-12-20 19:34:40.918 INFO  [main] CsvTaskRepository - Storage file does not exist yet, starting with an empty list: /tmp/junit13349069616826769555/tasks.csv
+2026-12-20 19:34:40.918 DEBUG [main] TaskFactory - Creating new task of type Обычная with id e9507dd4-eca8-408d-a827-4161cb5cc63b
+2026-12-20 19:34:40.918 DEBUG [main] CsvTaskRepository - Saved task e9507dd4-eca8-408d-a827-4161cb5cc63b
+2026-12-20 19:34:40.918 DEBUG [main] CsvTaskRepository - Deleted task e9507dd4-eca8-408d-a827-4161cb5cc63b
+2026-12-20 19:34:40.918 INFO  [main] CsvTaskRepository - Loaded 0 task(s) from /tmp/junit13349069616826769555/tasks.csv
+2026-12-20 19:34:40.937 INFO  [main] TaskService - Task deleted, id=1
+2026-12-20 19:34:59.400 INFO  [main] Main - === Lab 11 (Task Planner) Started ===
+2026-12-20 19:34:59.405 INFO  [main] CsvTaskRepository - Storage file does not exist yet, starting with an empty list: data/tasks.csv
+2026-12-20 19:34:59.405 DEBUG [main] TaskService - Returning 0 task(s).
+2026-12-20 19:34:59.406 INFO  [main] Main - Loaded 0 task(s) from storage.
+2026-12-20 19:34:59.406 WARN  [main] Main - Headless environment detected: the graphical interface cannot be started.
+2026-12-20 19:34:59.406 INFO  [main] Main - === Lab 11 Finished ===
+2026-12-20 19:37:48.129 INFO  [main] Main - === Lab 11 (Task Planner) Started ===
+2026-12-20 19:37:48.135 INFO  [main] CsvTaskRepository - Storage file does not exist yet, starting with an empty list: data/tasks.csv
+2026-12-20 19:37:48.136 DEBUG [main] TaskService - Returning 0 task(s).
+2026-12-20 19:37:48.136 INFO  [main] Main - Loaded 0 task(s) from storage.
+2026-12-20 19:37:48.180 INFO  [main] Main - === Lab 11 Started (GUI ready) ===
+2026-12-20 19:37:48.387 DEBUG [AWT-EventQueue-0] TaskService - Returning 0 task(s).
+2026-12-20 19:37:48.390 DEBUG [AWT-EventQueue-0] MainFrame - Table refreshed: 0 task(s), query='', sort=По приоритету
+2026-12-20 19:37:48.390 INFO  [AWT-EventQueue-0] MainFrame - Main window initialized.
+2026-12-20 19:37:48.395 INFO  [AWT-EventQueue-0] Main - Graphical interface started.
+2026-12-20 19:38:24.574 DEBUG [AWT-EventQueue-0] TaskFactory - Creating new task of type Обычная with id 4dc744f2-61db-4675-9f36-da9b8340336a
+2026-12-20 19:38:24.575 DEBUG [AWT-EventQueue-0] CsvTaskRepository - Saved task 4dc744f2-61db-4675-9f36-da9b8340336a
+2026-12-20 19:38:24.575 INFO  [AWT-EventQueue-0] TaskService - Task created: Обычная задача: Чето [Средний, К выполнению]
+2026-12-20 19:38:24.578 DEBUG [AWT-EventQueue-0] TaskService - Returning 1 task(s).
+2026-12-20 19:38:24.578 DEBUG [AWT-EventQueue-0] MainFrame - Table refreshed: 1 task(s), query='', sort=По приоритету
+2026-12-20 19:38:24.578 DEBUG [AWT-EventQueue-0] TaskService - Returning 1 task(s).
+2026-12-20 19:38:24.578 DEBUG [AWT-EventQueue-0] MainFrame - Table refreshed: 1 task(s), query='', sort=По приоритету
+2026-12-20 19:38:53.388 DEBUG [AWT-EventQueue-0] TaskService - Returning 1 task(s).
+2026-12-20 19:38:53.389 DEBUG [AWT-EventQueue-0] MainFrame - Table refreshed: 1 task(s), query='', sort=По приоритету
+2026-12-20 19:39:02.214 DEBUG [AWT-EventQueue-0] CsvTaskRepository - Deleted task 4dc744f2-61db-4675-9f36-da9b8340336a
+2026-12-20 19:39:02.214 INFO  [AWT-EventQueue-0] TaskService - Task deleted, id=4dc744f2-61db-4675-9f36-da9b8340336a
+2026-12-20 19:39:02.214 DEBUG [AWT-EventQueue-0] TaskService - Returning 0 task(s).
+2026-12-20 19:39:02.214 DEBUG [AWT-EventQueue-0] MainFrame - Table refreshed: 0 task(s), query='', sort=По приоритету
+2026-12-20 19:39:02.216 DEBUG [AWT-EventQueue-0] TaskService - Returning 0 task(s).
+2026-12-20 19:39:02.216 DEBUG [AWT-EventQueue-0] MainFrame - Table refreshed: 0 task(s), query='', sort=По приоритету
+2026-12-20 19:39:25.978 WARN  [main] TaskService - Attempt to delete non-existing task with id x
+2026-12-20 19:39:25.987 DEBUG [main] TaskService - Search 'milk' matched 1 task(s).
+2026-12-20 19:39:25.992 INFO  [main] CsvTaskRepository - Storage file does not exist yet, starting with an empty list: /tmp/junit9620001090297845255/tasks.csv
+2026-12-20 19:39:25.993 DEBUG [main] TaskFactory - Creating new task of type Обычная with id 691965df-e071-402b-ba07-69b4e21d2f22
+2026-12-20 19:39:25.993 DEBUG [main] TaskFactory - Creating new task of type Повторяющаяся with id 35224cc1-bbc8-4ce5-8684-f58028a9e453
+2026-12-20 19:39:25.994 DEBUG [main] CsvTaskRepository - Saved task 691965df-e071-402b-ba07-69b4e21d2f22
+2026-12-20 19:39:25.995 DEBUG [main] CsvTaskRepository - Saved task 35224cc1-bbc8-4ce5-8684-f58028a9e453
+2026-12-20 19:39:25.997 INFO  [main] CsvTaskRepository - Loaded 2 task(s) from /tmp/junit9620001090297845255/tasks.csv
+2026-12-20 19:39:26.000 DEBUG [main] TaskFactory - Creating new task of type Обычная with id 598be0af-8e14-4fa2-b074-cc094aa83d7a
+2026-12-20 19:39:26.006 WARN  [main] TaskService - Attempt to update non-existing task with id 1
+2026-12-20 19:39:26.014 DEBUG [main] TaskFactory - Creating new task of type Повторяющаяся with id 088993d1-3cce-4705-a0fe-1684fb89a455
+2026-12-20 19:39:26.030 INFO  [main] TaskService - Task created: Обычная задача: Do work [Высокий, К выполнению]
+2026-12-20 19:39:26.033 DEBUG [main] TaskFactory - Creating new task of type Обычная with id ce76bb7a-9b3e-402d-8b87-8ce6c387b53e
+2026-12-20 19:39:26.034 WARN  [main] TaskController - Task creation rejected: Название задачи не может быть пустым.
+2026-12-20 19:39:26.035 INFO  [main] CsvTaskRepository - Storage file does not exist yet, starting with an empty list: /tmp/junit5198913059798670551/tasks.csv
+2026-12-20 19:39:26.035 DEBUG [main] TaskFactory - Creating new task of type Обычная with id 1e7cb098-54cf-4b1a-a19c-2d0a323fe8c9
+2026-12-20 19:39:26.035 DEBUG [main] CsvTaskRepository - Saved task 1e7cb098-54cf-4b1a-a19c-2d0a323fe8c9
+2026-12-20 19:39:26.035 DEBUG [main] CsvTaskRepository - Deleted task 1e7cb098-54cf-4b1a-a19c-2d0a323fe8c9
+2026-12-20 19:39:26.035 INFO  [main] CsvTaskRepository - Loaded 0 task(s) from /tmp/junit5198913059798670551/tasks.csv
+2026-12-20 19:39:26.059 INFO  [main] TaskService - Task deleted, id=1
